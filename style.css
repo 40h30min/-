@@ -1,0 +1,35 @@
+body {
+  font-family: sans-serif;
+  background: #0a5c2d;
+  color: white;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin: 10px 0;
+}
+
+.tile {
+  width: 40px;
+  height: 60px;
+  background: #f5f5f5;
+  color: black;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.tile:hover {
+  transform: translateY(-4px);
+}
+
+.cpu-tile {
+  background: #ccc;
+  cursor: default;
+}
